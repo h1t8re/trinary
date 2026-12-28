@@ -1,1 +1,1 @@
-!(trinary_model)[trinary_model.png]
+![trinary_model](trinary_model.png)
