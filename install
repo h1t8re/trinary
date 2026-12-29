@@ -1,0 +1,8 @@
+cd stdlib;
+./install;
+cd ..;
+mkdir lib;
+mkdir include;
+cp -v ./stdlib/stdlib.o ./lib/stdlib.o;
+cp -v ./stdlib/stdlib.h ./include/stdlib.h;
+gcc -Wall -g ./lib/stdlib.o trinary.c -o trinary;
